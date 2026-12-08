@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blickfånget – läs bilden som en bildanalytiker</title>
+<meta name="description" content="Vad gör att blicken dras mot huset i fjärran? Om linjer, förgrund, perspektiv, reklam och bildens budskap – bild åk 4–6.">
+<meta property="og:title" content="Blickfånget – läs bilden som en bildanalytiker">
+<meta property="og:description" content="Ledande linjer, förgrund och bakgrund, perspektiv, reklamens knep och bildens budskap – bild åk 4–6.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://blickfanget.shipholm.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://blickfanget.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#f7f2e6;--text:#2b2b33;--accent:#b5532a;--mork:#7d3418;--ljus:#e8c9b6;--stjarna:#e8b53a;--fel:#c0392b;--kort:#fffdf7;--kol:#2f3436;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad">Vad drar blicken mot huset i fjärran?</p>
+
+  <div class="scen" id="scen" role="img" aria-label="Bild till frågan"></div>
+
+  <div class="svar" id="svar" role="group" aria-label="Svarskort"></div>
+
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Blickfånget</h1>
+    <p class="underrubrik">En bild är inte ett fönster. Någon har valt vad du ska se – och var du ska titta. Kan du hitta knepen?</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Blickfånget tränar bildanalys: att se hur en bild är byggd och vad den vill. Nivå 1: bildens byggstenar – ledande linjer, förgrund och bakgrund, färg, skugga och perspektiv. Nivå 2: reklambilden – vad som förstoras, vad som lämnas utanför, låg kamera, beskärning och vilka känslor bilden spelar på. Nivå 3: bildens budskap – text i bild, dokumentär eller reklam, beskuren bild, rubrikens roll och bildens funktion i en tidning.</p>
+      <p><strong>Bild åk 4–6.</strong> Det som tränas är att beskriva hur en bild är uppbyggd och att resonera om vad den förmedlar – inte att producera egna bilder.</p>
+      <p class="lgr22">Kursplan, bild åk 4–6: ”Olika element som bygger upp och skapar rumslighet i två- och tredimensionella bilder, till exempel linjer, färg och hur kombinationer av dessa kan användas i bildskapande arbete.”</p>
+      <p class="lgr22">Kursplan, bild åk 4–6: ”Mediebilder, till exempel reklam- och nyhetsbilder.”</p>
+      <p class="lgr22">Kursplan, bild åk 4–6: ”Hur bilder påverkar och förmedlar budskap. Ord och begrepp för att kunna samtala om bilders innehåll, uttryck och funktioner.”</p>
+      <p>Alla bilder i appen är ritade i kod – inga fotografier, inga lånade bilder. 15 uppgifter i tre nivåer. Ett fel kostar ingen stjärna; efter två fel pulserar rätt svar. Röst: OmniVoice · CC BY-NC. Inga uppgifter sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">5 uppgifter gjorda · 5 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Du ser vad bilden gör med dig.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 15 av 15</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
