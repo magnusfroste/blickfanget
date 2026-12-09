@@ -27,6 +27,8 @@ body{background:var(--papper);color:var(--text);font-family:"Trebuchet MS",Verda
 .kort.fel{border-color:var(--fel);}
 .kort.puls{animation:puls 1s ease-in-out infinite;}
 @keyframes puls{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(181,83,42,.5);}50%{transform:scale(1.04);box-shadow:0 0 0 12px rgba(181,83,42,0);}}
+.nastarad{display:flex;justify-content:center;margin:10px 0 0;}
+.nastarad[hidden]{display:none;}
 .forklaring{font-size:clamp(15px,1.8vw,21px);text-align:center;margin:8px 0 0;max-width:860px;color:var(--mork);}
 
 .skarm{position:fixed;inset:0;background:var(--papper);display:flex;align-items:center;justify-content:center;z-index:20;}
